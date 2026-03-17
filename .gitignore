@@ -1,0 +1,13 @@
+cat > .gitignore << 'EOF'
+data/
+checkpoints/
+predictions/
+predictions_cleaned/
+predictions_final/
+logs/
+__pycache__/
+*.pyc
+*.npy
+*.nii.gz
+*.pth
+EOF
